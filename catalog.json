@@ -1,6 +1,52 @@
 {
-  "checkedAt": "2026-11-22T07:25:04.526Z",
+  "checkedAt": "2026-11-29T03:47:08.760Z",
   "issues": [
+    {
+      "date": "2026-11-29",
+      "source": "https://pf.kakao.com/_WqHGb/115401864",
+      "pages": [
+        {
+          "src": "https://k.kakaocdn.net/dn/7jiJi/dJMcab03bca/YaJHCBpXRwOtxiU0hk4qDk/img.png",
+          "width": 720,
+          "height": 960
+        },
+        {
+          "src": "https://k.kakaocdn.net/dn/boFE3n/dJMcab7GsbB/ckhZxMjK3Pw4uImvNViKY0/img.png",
+          "width": 720,
+          "height": 960
+        },
+        {
+          "src": "https://k.kakaocdn.net/dn/bOAQCy/dJMcahmE0vz/SXtXO45KQi7K9pJNdwxWY1/img.png",
+          "width": 720,
+          "height": 960
+        },
+        {
+          "src": "https://k.kakaocdn.net/dn/x3mCa/dJMcafPWNHt/3yXKkDGt4jPvhY4m1jcHf1/img.png",
+          "width": 720,
+          "height": 960
+        },
+        {
+          "src": "https://k.kakaocdn.net/dn/c8OPHd/dJMcadqRP8K/93hNYokKPL0gZlGydd2SFk/img.png",
+          "width": 720,
+          "height": 960
+        },
+        {
+          "src": "https://k.kakaocdn.net/dn/PGwsu/dJMcaaOy7ks/H4RKEBY617BKwft9IG7eJ1/img.png",
+          "width": 720,
+          "height": 960
+        },
+        {
+          "src": "https://k.kakaocdn.net/dn/wc9bR/dJMcadRQ2VF/NbdnndCEBWLiHszL7jmgHk/img.png",
+          "width": 720,
+          "height": 960
+        },
+        {
+          "src": "https://k.kakaocdn.net/dn/chuq6P/dJMcabT6KN9/KNuJfCXQgX9vAErnFSKQFk/img.png",
+          "width": 720,
+          "height": 960
+        }
+      ]
+    },
     {
       "date": "2026-11-22",
       "source": "https://pf.kakao.com/_WqHGb/115321973",
@@ -840,42 +886,6 @@
         },
         {
           "src": "https://k.kakaocdn.net/dn/qMkte/dJMcag7jBYT/tFxSmUIXSrOPKKxaFOtTkK/img.png",
-          "width": 720,
-          "height": 960
-        }
-      ]
-    },
-    {
-      "date": "2026-07-12",
-      "source": "https://pf.kakao.com/_WqHGb/113940209",
-      "pages": [
-        {
-          "src": "https://k.kakaocdn.net/dn/H2eim/dJMcag7eV4n/RhV6htUkyVpYTBSjIwo9A1/img.png",
-          "width": 720,
-          "height": 960
-        },
-        {
-          "src": "https://k.kakaocdn.net/dn/TAORR/dJMcacjrQ7m/trajGmaRLZpTLcvN1unkL1/img.png",
-          "width": 720,
-          "height": 960
-        },
-        {
-          "src": "https://k.kakaocdn.net/dn/xxXLc/dJMcagM2qfN/ERnKezKc1awv3kkkGyZ4p1/img.png",
-          "width": 720,
-          "height": 960
-        },
-        {
-          "src": "https://k.kakaocdn.net/dn/baVj61/dJMcabx5nPt/xh7kUbMhrFBA6SmGkFeNX1/img.png",
-          "width": 720,
-          "height": 960
-        },
-        {
-          "src": "https://k.kakaocdn.net/dn/KQpTH/dJMcacw2HJ2/HaK4Nt71ku5f4w1FdXIDCK/img.png",
-          "width": 720,
-          "height": 960
-        },
-        {
-          "src": "https://k.kakaocdn.net/dn/cqiZ2q/dJMcafAxsZ5/L1wM5FkEV2b8PecBHyfKG0/img.png",
           "width": 720,
           "height": 960
         }
